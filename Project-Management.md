@@ -1,2 +1,2 @@
-- [Project Planning](Project-Management/Project-Planning)
-- [Objectives List](Project-Management/Objectives-List)
+- [Project Planning](Project-Planning)
+- [Objectives List](Objectives-List)
