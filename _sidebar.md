@@ -1,5 +1,5 @@
-##### [Home](../Home)
-##### [Proposal](../Proposal)
+##### [Home](Home)
+##### [Proposal](Proposal)
 ##### [Abstract](../Abstracrion)
 ##### [Project-Management](../Project-Management)
 - [Project-Planning](../Project-Management/Project-Planning)
