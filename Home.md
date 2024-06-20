@@ -1,8 +1,8 @@
 ## Contents
 - [Proposal](Proposal)
-- [Minutes](Project Sprints Minutes)
-- [Technical Documentation](Technical Documentation)
-- [References and Citations](References and Citations)
+- [Minutes](Project-Sprints-minutes)
+- [Technical-Documentation](Technical-Documentation)
+- [References-and-Citations](References-and-Citations)
 
 ## Members
 - Connor Wood (cw668)
