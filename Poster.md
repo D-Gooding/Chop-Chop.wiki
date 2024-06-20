@@ -1,0 +1,1 @@
+[A4_chop_chop_poster.pdf](uploads/712dd25aca9631d7b6ec9cf43b8f4aa5/A4_chop_chop_poster.pdf)

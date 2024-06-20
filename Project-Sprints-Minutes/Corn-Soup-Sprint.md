@@ -1,0 +1,1 @@
+[GroupMeeting1 - 12/11/2023](Project-Sprints-minutes/Corn-Soup-Sprint/GroupMeeting1)
