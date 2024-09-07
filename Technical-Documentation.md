@@ -3,4 +3,4 @@
 - [Backend](Technical Documentation/Backend Setup)
 - [YOLOv8 with CUDA](Technical Documentation/YOLOv8 with CUDA)
 - [Architecture](Architecture)
-- [Concurrency](Technical Documentation/Concurrency)
+- [Concurrency](Concurrency)
