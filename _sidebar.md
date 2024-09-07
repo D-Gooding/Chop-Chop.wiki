@@ -14,7 +14,7 @@
 - [ApplePie-Sprint](Apple-Pie-Sprint)
 - [EelRice-Sprint](Eel-Rice-Sprint)
 ##### [Technical-Documentation](Technical-Documentation)
-- [The-Document](Technical-Documentation/The-Document)
+- [The-Document](The-Document)
 - [Frontend-Setup](Technical-Documentation/Frontend-Setup)
 - [Backend-Setup](Technical-Documentation/Backend-Setup)
 - [YOLO-Setup](Technical-Documentation/YOLOv8-with-Cuda)
