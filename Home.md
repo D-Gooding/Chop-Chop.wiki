@@ -1,3 +1,5 @@
+PLEASE USE SIDE BAR TO NAVIGATE!
+
 ## Contents
 - [Proposal](Proposal)
 - [Minutes](Project-Sprints-minutes)
