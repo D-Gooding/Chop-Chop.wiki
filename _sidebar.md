@@ -6,7 +6,7 @@
 - [Objectives-List](Objectives-List)
 - [Object-Detection-Issues](Object-Detection-Issues-in-version-5)
 ##### [Project-Minutes](Project-Sprints-Minutes)
-- [Pizza-Sprint](Project-Sprints-Minutes/Pizza-Sprint)
+- [Pizza-Sprint](Pizza-Sprint)
 - [PeanutButter-Sprint](Project-Sprints-Minutes/Peanut-Butter-Sprint)
 - [SeaBream-Sprint](Project-Sprints-Minutes/Sea-Bream-Sprint)
 - [CornSoup-Sprint](Project-Sprints-Minutes/Corn-Soup-Sprint)
