@@ -1,4 +1,4 @@
-[GroupMeeting1 - 25/09/2023](Project-Sprints-minutes/Pizza-Sprint/GroupMeeting1)
+[GroupMeeting1 - 25/09/2023](GroupMeeting1)
 
 [SupervisorMeeting1 - 28/09/2023](Project-Sprints-minutes/Pizza-Sprint/SupervisorMeeting1)
 
