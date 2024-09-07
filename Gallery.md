@@ -23,6 +23,9 @@
 ![image](uploads/c102cbcfc829827bd3848b0dac7629bc/image.png)
 (did not work)
 
-## Final Showcase
-[![](http://img.youtube.com/vi/yDSFi-zb-kY/0.jpg)](https://youtu.be/yDSFi-zb-kY "Version 5 in action!")
+## Final Image recognition
+[![](http://img.youtube.com/vi/deR7ac0z8IA/0.jpg)](https://youtu.be/deR7ac0z8IA "Final Image recognition")
+
+## Final Video Showcase
+[![](http://img.youtube.com/vi/yDSFi-zb-kY/0.jpg)](https://youtu.be/yDSFi-zb-kY "Final Video Showcase")
 
